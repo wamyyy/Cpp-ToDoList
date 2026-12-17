@@ -32,6 +32,7 @@ Toutes les données sont automatiquement enregistrées dans un fichier texte et 
 <br>
 https://drive.google.com/file/d/1w8q-FU22DUlJSarsX_WlapFWP506ZlQi/view
 ## <b>Fonctionnalités</b>
+<br>
 
 | Fonctionnalité | Description |
 |---|---|
