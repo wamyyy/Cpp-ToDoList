@@ -70,4 +70,4 @@ Cpp-ToDoList/
 
 ## Auteurs
 
-Ayoub EL WAMY, Achraf KADDOURI, Abdellah OMALEK, Taha BENZAKI
+Ayoub EL WAMY , Achraf KADDOURI , Abdellah OMALEK , Taha BENZAKI
