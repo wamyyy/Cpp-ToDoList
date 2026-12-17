@@ -1,134 +1,61 @@
-# <b>Gestionnaire de Tâches — C++</b>
+# Gestionnaire de tâches C++
 
-<br>
+Un gestionnaire de tâches en ligne de commande, écrit en C++17. Il fonctionne sur Windows, Linux et macOS.
 
-> Gestionnaire de tâches en ligne de commande écrit en C++ avec une architecture orientée objet.  
-> Compatible avec Windows (CMD), Linux et macOS.
+Les tâches sont enregistrées dans `data/tasks.txt` et rechargées au prochain lancement.
 
-<br>
-<br>
+📎 [Voir le projet sur Google Drive](https://drive.google.com/file/d/1w8q-FU22DUlJSarsX_WlapFWP506ZlQi/view)
 
-## <b>Auteurs : </b>
+## Fonctionnalités
 
-Ayoub EL WAMY   / 
-ACHRAF KADDOURI    / 
-Abdellah OMALEK    / 
-Taha BENZAKI    .
+- Ajouter, modifier et supprimer une tâche (par ID)
+- Afficher toutes les tâches dans un tableau
+- Trier par priorité (les urgentes en premier)
+- Sauvegarde et chargement automatiques
 
-<br>
+Chaque tâche a un ID, un titre, une catégorie, une priorité et un statut.
 
-## <b>Aperçu</b>
+**Priorités :** Urgent, Élevée, Normale, Faible
 
-Ce projet est un gestionnaire de tâches basé sur le terminal qui permet aux utilisateurs de créer, organiser, modifier et sauvegarder des tâches directement depuis la ligne de commande.  
-Chaque tâche contient :
-- Un identifiant unique
-- Un titre
-- Une catégorie
-- Un niveau de priorité
-- Un statut
+**Statuts :** À faire, En cours, En attente, Terminée, Annulée
 
-Toutes les données sont automatiquement enregistrées dans un fichier texte et rechargées lors du prochain démarrage de l’application.
+La priorité et le statut se choisissent dans un menu numéroté, sans saisie libre.
 
-<br>
-https://drive.google.com/file/d/1w8q-FU22DUlJSarsX_WlapFWP506ZlQi/view
-## <b>Fonctionnalités</b>
-<br>
+## Compiler et lancer
 
-| Fonctionnalité | Description |
-|---|---|
-| Ajouter une tâche | Créer une tâche avec un titre, une catégorie, une priorité et un statut |
-| Modifier une tâche | Mettre à jour n’importe quel champ d’une tâche via son ID |
-| Supprimer une tâche | Supprimer une tâche à l’aide de son ID |
-| Afficher les tâches | Afficher toutes les tâches dans un tableau propre et aligné |
-| Trier les tâches | Trier les tâches par priorité (Urgent en premier) |
-| Sauvegarder les tâches | Enregistrer les tâches dans `data/tasks.txt` |
-| Charger les tâches | Recharger automatiquement les tâches sauvegardées |
+Il faut CMake 3.14+ et un compilateur C++17 (GCC, Clang ou MSVC).
 
-<br>
-
-## <b>Valeurs Acceptées</b>
-
-### <b>Niveaux de Priorité</b>
-
-| Choix | Valeur |
-|---|---|
-| 1 | Urgent |
-| 2 | Élevée |
-| 3 | Normale |
-| 4 | Faible |
-
-<br>
-
-### <b>Statut des Tâches</b>
-
-| Choix | Valeur |
-|---|---|
-| 1 | À faire |
-| 2 | En cours |
-| 3 | En attente |
-| 4 | Terminée |
-| 5 | Annulée |
-
-<br>
-
-> La priorité et le statut sont sélectionnés à l’aide de menus numérotés — la saisie libre n’est pas autorisée.
-
-<br>
-
-## <b>Compilation & Exécution</b>
-
-### <b>Prérequis</b>
-
-- CMake 3.14+
-- Compilateur compatible C++17 :
-  - GCC
-  - Clang
-  - MSVC
-
-<br>
-
-### <b>Option 1 : Exécution Rapide (Linux / macOS)</b>
-
-Vous pouvez configurer, compiler et exécuter le projet automatiquement en une seule étape :
+Sous Linux ou macOS, le script fait tout :
 
 ```bash
 chmod +x run.sh
 ./run.sh
 ```
 
-Si vous préférez compiler et exécuter le projet manuellement :
+Sinon, à la main :
 
-<b>1. Compiler le projet :</b>
+```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
-<b>2. Exécuter l’application :</b>
+```
 
-Linux / macOS :
+Puis :
 
-./build/bin/todo_app
+```bash
+./build/bin/todo_app          # Linux / macOS
+build\bin\todo_app.exe        # Windows
+```
 
-Windows CMD :
+Le dossier `data/` est créé automatiquement à la première sauvegarde.
 
-build\bin\todo_app.exe
-<br>
-
-Le dossier data/ est automatiquement créé lors de la première sauvegarde.
-
-<br>
-
-
-
-
-## <b>Structure du Projet</b>
+## Structure
 
 ```text
 Cpp-ToDoList/
+├── CMakeLists.txt
+├── run.sh
 ├── Projet/
 │   └── Rapport de Projet.pdf
-├── CMakeLists.txt
-├── .gitignore
-├── README.md
-├── run.sh
 ├── include/
 │   ├── Task.h
 │   ├── TaskManager.h
@@ -139,3 +66,8 @@ Cpp-ToDoList/
     ├── Task.cpp
     ├── TaskManager.cpp
     └── FileManager.cpp
+```
+
+## Auteurs
+
+Ayoub EL WAMY, Achraf KADDOURI, Abdellah OMALEK, Taha BENZAKI
